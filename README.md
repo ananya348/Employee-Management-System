@@ -83,7 +83,7 @@ It demonstrates practical implementation of:
   <img src="Screenshot 2026-08-12 225713.png" width="900">
 </p>
 
-> 📌 Replace this image with a screenshot of your actual application.
+
 
 ---
 
@@ -97,9 +97,7 @@ It demonstrates practical implementation of:
 
 ### ➕ Add Employee
 
-<p align="center">
-  <img src="screenshots/add-employee.png" width="900">
-</p>
+
 
 ---
 
