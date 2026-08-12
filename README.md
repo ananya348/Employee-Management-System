@@ -80,8 +80,7 @@ It demonstrates practical implementation of:
 ### 📊 Employee Management Dashboard
 
 <p align="center">
-  <img src="![Uploading Gemini_Generated_Image_x0pipgx0pipgx0pi.png…]()
-" width="900">
+  <img src="Screenshot 2026-08-12 225713.png" width="900">
 </p>
 
 > 📌 Replace this image with a screenshot of your actual application.
